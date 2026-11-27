@@ -1,5 +1,5 @@
 // Serves the locally decrypted files (stored in Cache Storage by index.html) under ./v/.
-const CACHE = "preview-v1";
+const CACHE = "preview-v2";
 const SCOPE = new URL("./", self.location.href);
 const VDIR = new URL("v/", SCOPE).href;
 

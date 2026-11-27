@@ -31,7 +31,7 @@
 (() => {
   const BASE = new URL("./", location.href);
   const VDIR = new URL("v/", BASE);
-  const CACHE = "preview-v1";
+  const CACHE = "preview-v2";
   const $ = (id) => document.getElementById(id);
   const b64 = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
 
